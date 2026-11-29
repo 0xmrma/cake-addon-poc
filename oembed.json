@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "type": "video",
+  "provider_name": "UnfurlProbe",
+  "provider_url": "https://0xmrma.github.io/cake-addon-poc/",
+  "title": "Unfurl probe",
+  "author_name": "research",
+  "width": 640,
+  "height": 360,
+  "thumbnail_url": "https://0xmrma.github.io/cake-addon-poc/icon.png",
+  "thumbnail_width": 300,
+  "thumbnail_height": 300,
+  "html": "<div id=\"oembed-probe\" data-marker=\"OEMBED_HTML_RENDERED\"><img src=\"https://0xmrma.github.io/cake-addon-poc/icon.png\" onerror=\"window.__OEMBED_XSS=location.host\" width=\"16\" height=\"16\"><span>oembed-html-reached</span></div>"
+}

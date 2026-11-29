@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unfurl test page</title>
+
+<!-- oEmbed discovery: if Pumble's unfurler follows this and trusts the returned html, it is XSS -->
+<link rel="alternate" type="application/json+oembed"
+      href="https://0xmrma.github.io/cake-addon-poc/oembed.json"
+      title="Unfurl test page">
+
+<!-- OpenGraph, including a video/rich hint so the unfurler tries the rich/embed path -->
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="Unfurl test &quot; onmouseover=1 x=&quot;">
+<meta property="og:description" content="unfurl probe &lt;b&gt;bold&lt;/b&gt; &quot;quote&quot;">
+<meta property="og:url" content="https://0xmrma.github.io/cake-addon-poc/unfurl.html">
+<meta property="og:image" content="https://0xmrma.github.io/cake-addon-poc/icon.png">
+<meta property="og:video:url" content="https://0xmrma.github.io/cake-addon-poc/unfurl.html">
+<meta property="og:video:width" content="640">
+<meta property="og:video:height" content="360">
+<meta name="twitter:card" content="player">
+<meta name="twitter:player" content="https://0xmrma.github.io/cake-addon-poc/unfurl.html">
+<meta name="twitter:player:width" content="640">
+<meta name="twitter:player:height" content="360">
+</head>
+<body>
+<h1>Unfurl probe</h1>
+<p>Authorized security research. This page exists only to be link-unfurled.</p>
+</body>
+</html>
