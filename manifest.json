@@ -1,17 +1,30 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.5.1",
   "key": "poc-addon-0xmrma",
   "name": "PoC Addon",
-  "description": "Authorized security research PoC add-on",
+  "description": "Authorized security research proof-of-concept add-on.",
   "baseUrl": "https://0xmrma.github.io/cake-addon-poc",
+  "minimalSubscriptionPlan": "FREE",
+  "scopes": [],
   "lifecycle": [],
   "webhooks": [],
   "components": [
     {
+      "type": "sidebar",
+      "accessLevel": "EVERYONE",
+      "path": "/",
+      "iconPath": "/icon.png",
+      "label": "PoC Addon"
+    },
+    {
       "type": "widget",
       "accessLevel": "EVERYONE",
       "path": "/",
-      "iconPath": "/icon.png"
+      "iconPath": "/icon.png",
+      "label": "PoC Addon"
     }
-  ]
+  ],
+  "settings": {
+    "tabs": []
+  }
 }
