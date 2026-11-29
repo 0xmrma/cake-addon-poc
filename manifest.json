@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "key": "poc-addon-0xmrma",
+  "name": "PoC Addon",
+  "description": "Authorized security research PoC add-on",
+  "baseUrl": "https://0xmrma.github.io/cake-addon-poc",
+  "lifecycle": [],
+  "webhooks": [],
+  "components": [
+    {
+      "type": "widget",
+      "accessLevel": "EVERYONE",
+      "path": "/",
+      "iconPath": "/icon.png"
+    }
+  ]
+}
