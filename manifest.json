@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.5.1",
   "key": "poc-addon-0xmrma",
-  "name": "PoC Addon",
+  "name": "ptest-addon-1",
   "description": "Authorized security research proof-of-concept add-on.",
   "baseUrl": "https://0xmrma.github.io/cake-addon-poc",
   "minimalSubscriptionPlan": "FREE",
@@ -14,14 +14,14 @@
       "accessLevel": "EVERYONE",
       "path": "/",
       "iconPath": "/icon.png",
-      "label": "PoC Addon"
+      "label": "ptest-addon-1"
     },
     {
       "type": "widget",
       "accessLevel": "EVERYONE",
       "path": "/",
       "iconPath": "/icon.png",
-      "label": "PoC Addon"
+      "label": "ptest-addon-1"
     }
   ]
 }
